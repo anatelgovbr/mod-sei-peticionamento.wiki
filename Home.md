@@ -18,10 +18,3 @@ Caso queira contribuir com demanda ou mesmo o desenvolvimento colaborativo, deve
  * Demanda desenvolvida, merge realizado e release incluindo o desenvolvimento publicada.
 7. Rejeitada
  * Demanda rejeitada, seja pela pertinência da nova demanda ou por não se tratar de um defeito de fato.
-
-Para realizar desenvolvimento, é importante acessar a página de [Documentação de Apoio](https://softwarepublico.gov.br/social/sei/manuais/documentacao-de-apoio "Acesse a página") do projeto SEI no Portal do SPB e ler com atenção:
-* Manual de WebSservices
-* Padrão de Codificação PHP
-* Padrão de Modelagem de Dados  **(somente no caso de desenvolvimento que envolver banco de dados)**
-* Ambiente de Desenvolvimento - Vagrant  **(Importante!!! Garante ambiente de desenvolvimento padronizado)**
-* Desenvolvimento Colaborativo e de Módulos **(Importante!!! Orientações gerais para o desenvolvimento e script de banco próprio para o SEI)**
